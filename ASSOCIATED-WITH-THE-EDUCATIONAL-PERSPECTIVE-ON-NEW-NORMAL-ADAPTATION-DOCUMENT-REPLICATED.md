@@ -1,0 +1,3 @@
+[ASSOCIATED WITH THE EDUCATIONAL PERSPECTIVE ON NEW NORMAL ADAPTATION DOCUMENT REPLICATED](https://www.flipsnack.com/newnormaleducationYES2021/)Welcome to the flipbook2 wiki!
+https://www.flipsnack.com/newnormaleducationYES2021/associated-with-the-educational-perspective-on-new-normal-adapta.html
+https://www.flipsnack.com/newnormaleducationYES2021/associated-with-the-educational-perspective-on-new-normal-adapta.html``
